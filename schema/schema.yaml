@@ -1,0 +1,54 @@
+# Canonical frontmatter schema for every note under notes/.
+# This file is the machine-readable source of truth read by
+# scripts/validate_frontmatter.py. The human-facing contract lives in
+# AGENTS.md ("Data model" section); the two must never diverge.
+
+required_fields:
+  - id
+  - type
+  - domain
+  - status
+  - confidence
+  - created
+  - updated
+  - version
+  - source
+  - related
+  - depends_on
+  - tags
+
+enums:
+  type:
+    - Identity
+    - Decision
+    - Framework
+    - Project
+    - Lesson
+    - Preference
+    - Person
+    - Reference
+  status:
+    - draft
+    - active
+    - archived
+    - deprecated
+  confidence:
+    - low
+    - medium
+    - high
+
+# Fields that must never appear: inverse relationships are always derived
+# by querying forward edges, never hand-authored (see AGENTS.md).
+forbidden_fields:
+  - depended_on_by
+  - dependents
+  - backlinks
+
+# related / depends_on entries must be [[wikilink]] strings, never bare ids.
+wikilink_fields:
+  - related
+  - depends_on
+
+date_fields:
+  - created
+  - updated

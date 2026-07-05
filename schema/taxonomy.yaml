@@ -1,0 +1,18 @@
+# Life-domain taxonomy — the second categorization axis, orthogonal to `type`.
+# The `domain` field of every note must start with one of these top-level
+# namespaces. Dot-suffixes beneath a namespace are free-form and nest
+# arbitrarily (e.g. career.sae-hub, career.ldp-rotation).
+#
+# To add a domain: add a line here and describe it in
+# notes/ref-domain-taxonomy.md. The validation script picks it up
+# automatically — no script change needed.
+
+domains:
+  - identity        # values, cognitive style, writing voice
+  - career          # work, roles, projects-at-work (nest per engagement)
+  - finance         # investing frameworks, tax, capital-structure models
+  - health
+  - relationships
+  - philosophy      # worldview, epistemics
+  - learning        # skills being built, credentials
+  - frameworks      # cross-cutting mental models referenced from many domains
