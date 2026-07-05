@@ -6,8 +6,8 @@ status: active
 confidence: medium
 created: 2026-07-06
 updated: 2026-07-06
-version: 1
-source: "sources/Current Identity.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
+version: 2
+source: "sources/Current Identity.txt and sources/Cognitive Operating System.txt — AI-synthesized profiles from conversation history, endorsed 2026-07"
 related: ["[[idn-operating-philosophy]]", "[[idn-evolution-2024-2026]]"]
 depends_on: []
 tags: [leverage, optionality, career-lens]
@@ -29,6 +29,8 @@ I no longer define success by getting promoted or obtaining impressive job title
 - What options does this open later that I don't have today?
 - What about this makes me harder to replace?
 - How much does this increase my decision-making influence, as opposed to only my execution volume?
+
+The lens generalizes beyond career — it is my hidden optimization function across domains. What I consistently maximize is general leverage: knowledge that scales, skills that transfer, communication that influences, systems that automate, money that compounds, networks that create opportunities, personal brand that opens doors, and AI and tooling that multiply productivity. Everything ultimately reduces to increasing output per unit of effort, which is why the same pattern appears in domains as different as investing ([[idn-money-as-freedom]]) and dashboard-building.
 
 Two beliefs are the mechanism underneath this lens rather than separate ideas: learning compounds, which is why I consistently choose learning opportunities reusable elsewhere over ones that are locally impressive; and optionality is valuable in itself, which is why many of my decisions maximize future flexibility even at some present cost. I believe this lens is durable, but I note it was synthesized from my conversation history by an AI profile rather than written first-person, so specific phrasings carry medium confidence even where the pattern is clearly real.
 
