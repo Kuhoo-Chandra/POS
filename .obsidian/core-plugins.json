@@ -1,0 +1,8 @@
+{
+  "templates": true,
+  "graph": true,
+  "backlink": true,
+  "search": true,
+  "file-explorer": true,
+  "quick-switcher": true
+}

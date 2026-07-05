@@ -1,0 +1,16 @@
+#!/bin/sh
+# Pre-commit gate: reject any commit that stages a schema-invalid note.
+# Install once per clone:  git config core.hooksPath .githooks
+
+if command -v python3 >/dev/null 2>&1; then
+    PY=python3
+elif command -v python >/dev/null 2>&1; then
+    PY=python
+elif command -v py >/dev/null 2>&1; then
+    PY=py
+else
+    echo "pre-commit: no Python interpreter found (python3/python/py)" >&2
+    exit 1
+fi
+
+exec "$PY" scripts/validate_frontmatter.py --staged
