@@ -8,7 +8,7 @@ created: 2026-07-07
 updated: 2026-07-07
 version: 1
 source: "sources/Professional Profile.txt — Phase 1 (ION leveraged-finance dashboard) — AI-synthesized profile endorsed 2026-07 (Pass 2 re-extraction, supersedes les-tech-in-service-of-business-phase1; voice corrected from first person to third-person declarative per the Pass 2 Voice rule)"
-related: ["[[proj-ion-leveraged-finance-dashboard]]"]
+related: ["[[proj-ion-leveraged-finance-dashboard]]", "[[frw-weight-cross-disciplinary-ownership]]"]
 depends_on: ["[[proj-ion-leveraged-finance-dashboard]]"]
 tags: [ion, career-trajectory, product-thinking]
 ---
@@ -28,7 +28,7 @@ The dashboard's value came entirely from how well it served a specific professio
 End-to-end ownership across disciplines is the mechanism that produces this kind of engagement shift, not merely a correlated preference: exposure to real financial and legal workflows makes abstract algorithmic problems feel less interesting by comparison once the alternative — technical work whose value is directly traceable to a business outcome — has been experienced directly.
 
 ## How to apply it
-Future project or role evaluation should weight end-to-end, cross-disciplinary ownership highly, since it reliably produces this kind of engagement. The boundary condition: a technically deep but narrowly-scoped assignment, even in an interesting domain, is a weaker fit under this pattern than a shallower but cross-disciplinary one.
+This generalizes into a portable evaluation rule, [[frw-weight-cross-disciplinary-ownership]]: future project or role evaluation should weight end-to-end, cross-disciplinary ownership highly, since it reliably produces this kind of engagement. The boundary condition: a technically deep but narrowly-scoped assignment, even in an interesting domain, is a weaker fit under this pattern than a shallower but cross-disciplinary one.
 
 ## Questions this note answers
 - What produced the earliest shift away from pure algorithmic work toward business-problem-solving?
