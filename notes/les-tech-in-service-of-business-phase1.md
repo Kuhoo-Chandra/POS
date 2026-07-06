@@ -2,18 +2,20 @@
 id: les-tech-in-service-of-business-phase1
 type: Lesson
 domain: career
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Professional Profile.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[proj-ion-leveraged-finance-dashboard]]"]
+related: ["[[proj-ion-leveraged-finance-dashboard]]", "[[les-tech-in-service-of-business-phase1-r2]]"]
 depends_on: ["[[proj-ion-leveraged-finance-dashboard]]"]
 tags: [ion, career-trajectory, product-thinking]
 ---
 
 # Working across markets, legal, and enterprise software shifted me away from pure ML
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[les-tech-in-service-of-business-phase1-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This lesson records the earliest identifiable inflection point away from pure technical work and toward business-problem-solving, so later shifts (Corporate Development, product ownership) can be read as continuation rather than as unrelated pivots.

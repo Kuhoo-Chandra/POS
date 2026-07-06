@@ -2,18 +2,20 @@
 id: les-corp-dev-shifted-decision-lens
 type: Lesson
 domain: career
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Professional Profile.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[les-tech-in-service-of-business-phase1]]", "[[idn-systems-thinker-r2]]"]
+related: ["[[les-tech-in-service-of-business-phase1]]", "[[idn-systems-thinker-r2]]", "[[les-corp-dev-shifted-decision-lens-r2]]"]
 depends_on: ["[[les-tech-in-service-of-business-phase1]]"]
 tags: [corporate-development, decision-making, ion]
 ---
 
 # Corporate Development changed my default question from "how do we build this" to "what decision does this enable"
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[les-corp-dev-shifted-decision-lens-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This lesson records the single mental-model change that the Corporate Development rotation produced, because the source material identifies it as having changed my thinking more than any individual technical project, and it is the direct precursor to the later product-ownership shift.

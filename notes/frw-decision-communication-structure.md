@@ -2,18 +2,20 @@
 id: frw-decision-communication-structure
 type: Framework
 domain: frameworks
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Professional Profile.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[frw-communication-quality-r2]]", "[[frw-communication-is-leverage]]"]
+related: ["[[frw-communication-quality-r2]]", "[[frw-communication-is-leverage]]", "[[frw-decision-communication-structure-r2]]"]
 depends_on: []
 tags: [communication, stakeholder-updates, structure]
 ---
 
 # The four-part structure for stakeholder and decision communication
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[frw-decision-communication-structure-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This framework is the structural template I default to for stakeholder updates, design proposals, project summaries, performance reviews, and executive communications, distinct from [[frw-communication-quality-r2]]'s diagnostics — that framework tests whether an explanation is already clear, while this one is the shape I build the explanation in before testing it.
