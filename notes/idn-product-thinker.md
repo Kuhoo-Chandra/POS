@@ -6,9 +6,9 @@ status: active
 confidence: medium
 created: 2026-07-06
 updated: 2026-07-06
-version: 1
-source: "sources/Current Identity.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[idn-operating-above-level]]", "[[idn-evolution-2024-2026]]"]
+version: 2
+source: "sources/Current Identity.txt and sources/Professional Profile.txt — AI-synthesized profiles from conversation history, endorsed 2026-07"
+related: ["[[idn-operating-above-level]]", "[[idn-evolution-2024-2026]]", "[[proj-sales-intelligence-app]]"]
 depends_on: []
 tags: [product-thinking, judgment]
 ---
@@ -30,7 +30,7 @@ The shift matters because the two mindsets fail differently: a pure engineer can
 - What tradeoffs exist, and which ones are we accepting silently?
 - What will users actually experience, as opposed to what the architecture diagram promises?
 
-I believe this shift became obvious over the last year and was driven substantially by owning product analytics and full project lifecycles (see [[les-inflection-points-ion-era]]), so I hold the direction of the shift with high confidence even though the profile's specific framing of it carries medium confidence.
+I believe this shift became obvious over the last year and was driven substantially by owning product analytics and full project lifecycles (see [[les-inflection-points-ion-era]]), so I hold the direction of the shift with high confidence even though the profile's specific framing of it carries medium confidence. The clearest current evidence is [[proj-sales-intelligence-app]]: across dozens of conversations about that project, my first instinct is consistently to ask what user problem is being solved, how success will be measured, what telemetry should exist, what decisions the data enables, what trade-offs exist, and how a feature fits the broader product, rather than how it should be implemented — the same five-question checklist above, restated in this project's own terms.
 
 ## Questions this note answers
 - Do I identify as an engineer or a product person, and what changed?
