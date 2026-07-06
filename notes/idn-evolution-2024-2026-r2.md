@@ -7,7 +7,7 @@ confidence: medium
 created: 2026-07-07
 updated: 2026-07-07
 version: 1
-source: "sources/Current Identity.txt — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes idn-evolution-2024-2026)"
+source: "sources/Current Identity.txt, section 'How this identity has changed over the past 12-36 months' (lines 107-201) — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes idn-evolution-2024-2026)"
 related: ["[[idn-leverage-over-career-r2]]", "[[idn-product-thinker-r2]]"]
 depends_on: ["[[les-inflection-points-ion-era-r2]]"]
 tags: [evolution, trajectory, self-model]

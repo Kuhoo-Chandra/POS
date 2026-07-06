@@ -7,7 +7,7 @@ confidence: medium
 created: 2026-07-07
 updated: 2026-07-07
 version: 1
-source: "sources/Current Identity.txt — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes idn-recurring-thought-patterns)"
+source: "sources/Current Identity.txt, section 'Recurring Thought Patterns' (lines 497-550) — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes idn-recurring-thought-patterns)"
 related: ["[[idn-systems-thinker-r2]]", "[[idn-stable-strengths-r2]]"]
 depends_on: []
 tags: [thought-patterns, cognitive-style, coherence]

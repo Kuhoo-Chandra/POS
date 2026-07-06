@@ -7,7 +7,7 @@ confidence: medium
 created: 2026-07-07
 updated: 2026-07-07
 version: 1
-source: "sources/Current Identity.txt — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes idn-leverage-over-career)"
+source: "sources/Current Identity.txt, lines 2-16 (opening leverage-orientation passage) — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes idn-leverage-over-career)"
 related: ["[[idn-operating-philosophy-r2]]", "[[frw-leverage-evaluation-checklist]]"]
 depends_on: []
 tags: [leverage, optionality, career-lens]

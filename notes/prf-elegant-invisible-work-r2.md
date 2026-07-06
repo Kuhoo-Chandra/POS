@@ -7,7 +7,7 @@ confidence: medium
 created: 2026-07-07
 updated: 2026-07-07
 version: 1
-source: "sources/Current Identity.txt — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes prf-elegant-invisible-work)"
+source: "sources/Current Identity.txt, lines 92-105 (invisible-work / elegant-engineering passage) — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes prf-elegant-invisible-work)"
 related: ["[[idn-simplifier-of-complexity-r2]]"]
 depends_on: []
 tags: [aesthetics, engineering-taste, friction]

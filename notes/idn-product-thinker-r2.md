@@ -7,7 +7,7 @@ confidence: medium
 created: 2026-07-07
 updated: 2026-07-07
 version: 1
-source: "sources/Current Identity.txt — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes idn-product-thinker)"
+source: "sources/Current Identity.txt, lines 74-90 (product-thinker passage) — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes idn-product-thinker)"
 related: ["[[frw-product-thinking-checklist]]"]
 depends_on: []
 tags: [product-thinking, judgment]

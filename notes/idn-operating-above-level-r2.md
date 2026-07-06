@@ -7,7 +7,7 @@ confidence: medium
 created: 2026-07-07
 updated: 2026-07-07
 version: 1
-source: "sources/Current Identity.txt — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes idn-operating-above-level)"
+source: "sources/Current Identity.txt, lines 60-72 (operating-above-current-level passage) — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes idn-operating-above-level)"
 related: ["[[prf-growth-edges]]"]
 depends_on: []
 tags: [career-stage, influence, tension]

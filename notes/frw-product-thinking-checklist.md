@@ -8,7 +8,7 @@ created: 2026-07-07
 updated: 2026-07-07
 version: 1
 source: "sources/Current Identity.txt — five-question checklist embedded in the product-thinker identity description, AI-synthesized profile endorsed 2026-07"
-related: ["[[idn-product-thinker]]"]
+related: ["[[idn-product-thinker-r2]]"]
 depends_on: []
 tags: [product-thinking, judgment]
 ---

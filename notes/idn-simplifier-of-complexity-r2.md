@@ -7,7 +7,7 @@ confidence: medium
 created: 2026-07-07
 updated: 2026-07-07
 version: 1
-source: "sources/Current Identity.txt — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes idn-simplifier-of-complexity)"
+source: "sources/Current Identity.txt, lines 34-59 (simplifier-of-complexity passage) — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes idn-simplifier-of-complexity)"
 related: ["[[frw-clarity-test-of-explanation]]", "[[frw-clarity-beats-complexity]]"]
 depends_on: []
 tags: [clarity, communication, anti-jargon]

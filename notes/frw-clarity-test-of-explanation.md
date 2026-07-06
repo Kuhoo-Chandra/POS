@@ -8,7 +8,7 @@ created: 2026-07-07
 updated: 2026-07-07
 version: 1
 source: "sources/Current Identity.txt — the two-sided clarity test embedded in the complexity-simplifying identity description, AI-synthesized profile endorsed 2026-07"
-related: ["[[idn-simplifier-of-complexity]]"]
+related: ["[[idn-simplifier-of-complexity-r2]]"]
 depends_on: []
 tags: [clarity, communication, anti-jargon]
 ---

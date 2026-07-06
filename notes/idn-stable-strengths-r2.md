@@ -7,7 +7,7 @@ confidence: high
 created: 2026-07-07
 updated: 2026-07-07
 version: 1
-source: "sources/Current Identity.txt — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes idn-stable-strengths)"
+source: "sources/Current Identity.txt, section 'Stable Strengths (Traits that have remained consistent)' (lines 272-362) — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes idn-stable-strengths)"
 related: ["[[idn-recurring-thought-patterns-r2]]"]
 depends_on: []
 tags: [strengths, traits, cognitive-style]

@@ -7,7 +7,7 @@ confidence: medium
 created: 2026-07-07
 updated: 2026-07-07
 version: 1
-source: "sources/Current Identity.txt — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes idn-systems-thinker)"
+source: "sources/Current Identity.txt, lines 18-32 (systems-thinker passage) — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes idn-systems-thinker)"
 related: ["[[idn-operating-philosophy-r2]]"]
 depends_on: []
 tags: [systems-thinking, cognitive-style]

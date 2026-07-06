@@ -7,7 +7,7 @@ confidence: medium
 created: 2026-07-07
 updated: 2026-07-07
 version: 1
-source: "sources/Current Identity.txt — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes les-inflection-points-ion-era; voice corrected from first person to third-person declarative per the Pass 2 Voice rule)"
+source: "sources/Current Identity.txt, section 'Key Inflection Points' (lines 203-270) — AI-synthesized profile from conversation history, endorsed 2026-07 (Pass 2 re-extraction, supersedes les-inflection-points-ion-era; voice corrected from first person to third-person declarative per the Pass 2 Voice rule)"
 related: ["[[frw-communication-is-leverage]]", "[[idn-product-thinker-r2]]"]
 depends_on: []
 tags: [ion, ownership, inflection-points]
