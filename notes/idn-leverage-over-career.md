@@ -6,9 +6,9 @@ status: active
 confidence: medium
 created: 2026-07-06
 updated: 2026-07-06
-version: 2
-source: "sources/Current Identity.txt and sources/Cognitive Operating System.txt — AI-synthesized profiles from conversation history, endorsed 2026-07"
-related: ["[[idn-operating-philosophy]]", "[[idn-evolution-2024-2026]]"]
+version: 3
+source: "sources/Current Identity.txt, sources/Cognitive Operating System.txt, and sources/Financial Operating System.txt — AI-synthesized profiles from conversation history, endorsed 2026-07"
+related: ["[[idn-operating-philosophy]]", "[[idn-evolution-2024-2026]]", "[[frw-multi-capital-wealth-model]]"]
 depends_on: []
 tags: [leverage, optionality, career-lens]
 ---
@@ -33,6 +33,8 @@ I no longer define success by getting promoted or obtaining impressive job title
 The lens generalizes beyond career — it is my hidden optimization function across domains. What I consistently maximize is general leverage: knowledge that scales, skills that transfer, communication that influences, systems that automate, money that compounds, networks that create opportunities, personal brand that opens doors, and AI and tooling that multiply productivity. Everything ultimately reduces to increasing output per unit of effort, which is why the same pattern appears in domains as different as investing ([[idn-money-as-freedom]]) and dashboard-building.
 
 Two beliefs are the mechanism underneath this lens rather than separate ideas: learning compounds, which is why I consistently choose learning opportunities reusable elsewhere over ones that are locally impressive; and optionality is valuable in itself, which is why many of my decisions maximize future flexibility even at some present cost. I believe this lens is durable, but I note it was synthesized from my conversation history by an AI profile rather than written first-person, so specific phrasings carry medium confidence even where the pattern is clearly real.
+
+The clearest framing of this lens is that I treat my career almost exactly the way an experienced investor treats capital allocation, evaluating work by whether it builds transferable skills, increases visibility, develops expertise, creates leverage, expands future opportunities, or improves strategic understanding — the same five questions above, restated as an investment-evaluation checklist. This is why my sequence of roles (leveraged finance, spend optimization, analytics, legal data, corporate development, M&A-related workflows, stakeholder communication per [[idn-career-trajectory-breadth]]) reads as a deliberate portfolio of investments in future earning power rather than a series of unrelated jobs — the underlying capital being accumulated is the six-form model in [[frw-multi-capital-wealth-model]], not salary alone.
 
 ## Questions this note answers
 - How do I decide whether a job, project, or opportunity is worth taking?
