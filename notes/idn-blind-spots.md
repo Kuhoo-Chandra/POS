@@ -6,8 +6,8 @@ status: active
 confidence: medium
 created: 2026-07-06
 updated: 2026-07-06
-version: 2
-source: "sources/Current Identity.txt and sources/Cognitive Operating System.txt — AI-synthesized profiles from conversation history, endorsed 2026-07"
+version: 3
+source: "sources/Current Identity.txt, sources/Cognitive Operating System.txt, and sources/Personal Ventures & Thought-Process.txt — AI-synthesized profiles from conversation history, endorsed 2026-07"
 related: ["[[idn-stable-strengths]]", "[[frw-decisions-from-incentives]]", "[[idn-operating-above-level]]"]
 depends_on: []
 tags: [blind-spots, self-model, growth]
@@ -19,7 +19,7 @@ tags: [blind-spots, self-model, growth]
 This note records the recurring gaps in my own patterns so that decisions, plans, and self-assessments can be checked against them — a blind spot that is written down and linked is at least partially defused.
 
 ## Summary
-Six recurring patterns limit me as of mid-2026: I over-refine frameworks when I should execute; I optimize for comprehensiveness when "good enough" would unblock action; I underestimate politics and emotion in organizations; I set standards high enough to create unnecessary pressure; I can dismiss directionally useful ideas because they aren't yet stated precisely; and my transition from individual contributor to systems leader is real but incomplete. These are mostly the shadow side of my strengths rather than independent flaws.
+Eight recurring patterns limit me as of mid-2026: I over-refine frameworks when I should execute; I optimize for comprehensiveness when "good enough" would unblock action; I underestimate politics and emotion in organizations; I set standards high enough to create unnecessary pressure; I can dismiss directionally useful ideas because they aren't yet stated precisely; my transition from individual contributor to systems leader is real but incomplete; my breadth of interest risks indefinite learning in place of committing to one large opportunity; and I may still narrate myself with an outdated story ("I have lots of different ideas") that no longer matches how integrated my thinking has become. These are mostly the shadow side of my strengths rather than independent flaws.
 
 ## Core Content
 Each blind spot has a causal structure worth preserving, because the mechanism is what makes it detectable in the moment.
@@ -32,7 +32,9 @@ I tend to assume that if the analysis is sound and the communication is clear, p
 
 My high standard for explanations, itself a strength, can lead me to dismiss ideas that are directionally useful because they aren't yet expressed with the precision I want — which filters out exactly the early-stage, half-formed input that exploration depends on. The counterweight is real but partial: my recent pattern of asking for tradeoffs rather than certainty shows growing tolerance for incomplete information, yet the instinct to wait for a more complete framework remains.
 
-I often ask for the best, most detailed, most comprehensive version of things, which reflects ambition and pride in the work but creates unnecessary pressure and makes incremental progress harder to feel satisfied with.
+I often ask for the best, most detailed, most comprehensive version of things, which reflects ambition and pride in the work but creates unnecessary pressure and makes incremental progress harder to feel satisfied with. In venture work this same trait appears as a standards-vs-shipping tension — the craftsperson in me can subtly delay publications, launches, and the feedback loops they would open, which matters most exactly where shipping is the bottleneck ([[proj-financial-education]] being the likeliest first casualty).
+
+Two venture-scale patterns were added in mid-2026. Intellectual over-expansion is named as my biggest risk: genuine curiosity across many fields creates the temptation to keep learning indefinitely instead of committing sufficient time to one large opportunity — with the honest counterweight that my interests have been converging rather than expanding over the last two years, so the trend is right even though the risk stays live. And my self-narrative may lag reality: "I have lots of different ideas" was accurate around 2024, but my thinking has since integrated into one system of connected assets, and describing myself with the old story undersells the coherence to others and to myself.
 
 Finally, I already think beyond my immediate tasks, but the skills of shaping roadmaps, aligning stakeholders, and prioritizing at organizational level are still being built — the IC-to-systems-leader transition is in progress, not complete, and I should not evaluate myself as though it were finished.
 

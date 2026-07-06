@@ -1,0 +1,98 @@
+Professional Profile (Current - July 2026)
+Overview
+Over the past two years, your career has followed an unusual trajectory compared to a typical software engineer or data scientist. Rather than specializing deeper in one technical discipline, you've consistently moved closer to business decision-making while retaining a strong technical foundation.
+Your progression has looked something like this:
+Data Science → Financial Analytics → Corporate Development → Product & Technical Strategy
+At each step, you've deliberately sought roles that increase your understanding of how businesses operate, how strategic decisions are made, and how technology can improve those decisions.
+Unlike many early-career professionals who optimize for technical depth alone, you've consistently optimized for breadth across finance, product, engineering, and strategy.
+________________________________________
+Phase 1 — Building Technical Credibility
+Your first role at ION gave you a foundation in analytics engineering and financial data.
+During this period you worked across internal transformation initiatives involving analytics, reporting, data pipelines, and dashboarding. Rather than simply delivering technical outputs, you became comfortable owning projects end-to-end: gathering requirements, working with stakeholders, implementing solutions, and presenting outcomes.
+One of your defining projects involved building an analytical dashboard for lawyers working in the leveraged finance space. The objective wasn't simply to visualize data—it was to help legal professionals identify unusual market activity, trends, and outliers across high-yield bonds and loans more efficiently.
+That experience exposed you to financial markets, legal workflows, and enterprise software simultaneously. It also shifted your interests away from pure machine learning toward solving real business problems using technology.
+________________________________________
+Phase 2 — Transition into Corporate Development
+Your move into Corporate Development represented a much bigger shift than simply changing teams.
+Instead of focusing primarily on building analytics, your work became centered around understanding how businesses grow, how acquisitions are evaluated, how operating companies are managed, and how executive decisions are supported with data.
+Over roughly a year, your exposure expanded well beyond traditional analytics work.
+You became involved in projects spanning:
+•	spend optimization 
+•	acquisition-related data 
+•	financial reporting 
+•	operational metrics 
+•	internal business intelligence 
+•	executive dashboards 
+•	legal workflow support 
+•	cross-functional operational improvements 
+Rather than viewing technology as the end goal, you increasingly began viewing it as one component within broader business strategy.
+This period fundamentally changed how you approach problems. Your questions shifted from "How do we build this?" toward "What decision is this helping the business make?"
+________________________________________
+How Corporate Development Changed Your Thinking
+Looking back across our conversations, Corporate Development seems to have changed your mental model more than any individual technical project.
+You became much more focused on:
+•	understanding commercial context before proposing technical solutions 
+•	measuring business outcomes instead of technical outputs 
+•	evaluating trade-offs between effort and business value 
+•	simplifying complexity for executive stakeholders 
+•	connecting data, finance, legal, and operational perspectives rather than treating them as separate disciplines 
+This explains why many of your current product conversations naturally revolve around user workflows, adoption metrics, instrumentation, and prioritization rather than implementation details.
+________________________________________
+Phase 3 — Product Ownership Mindset
+More recently, your work on the sales intelligence application has accelerated another evolution.
+Although you're still deeply involved in technical discussions, your focus has moved noticeably toward product ownership.
+Across dozens of conversations, a consistent pattern has emerged.
+When discussing new functionality, your first instinct is rarely to ask how something should be implemented.
+Instead, you ask questions like:
+•	What user problem are we solving? 
+•	How will we measure whether this is successful? 
+•	What telemetry should exist? 
+•	What decisions will this data enable? 
+•	What are the trade-offs? 
+•	How does this fit into the broader product? 
+That shift is significant because it reflects product thinking rather than engineering thinking.
+________________________________________
+Technical Strengths
+Your technical capability is strongest when technology intersects with business problems.
+Rather than enjoying isolated algorithmic challenges, you seem most engaged when working across multiple disciplines simultaneously—for example, combining software architecture, analytics, finance, user experience, and product strategy into a single solution.
+You have become particularly comfortable reasoning about:
+•	analytics architecture 
+•	product instrumentation 
+•	enterprise applications 
+•	APIs and integrations 
+•	data modelling 
+•	KPI design 
+•	workflow optimisation 
+•	system design from a business perspective 
+One notable characteristic is that you rarely think about individual features in isolation. Instead, you naturally consider how features interact within a larger system and how those systems ultimately support business objectives.
+________________________________________
+Communication as a Professional Skill
+One of the most distinctive aspects of your professional development has been the amount of attention you've given to communication.
+Over the past year, we've spent a considerable amount of time refining stakeholder updates, design proposals, project summaries, performance reviews, and executive communications.
+A recurring principle appears throughout all of these discussions:
+Good work should be easy to explain.
+You've repeatedly rejected language that sounds impressive but obscures meaning. Instead, you prefer communication that starts with the business problem, explains why a decision was made, outlines what changed, and concludes with the expected impact.
+This philosophy now influences not only how you write but also how you design software.
+________________________________________
+Current Career Direction
+Based on our conversations throughout 2026, I don't think your long-term ambition is to become the strongest individual software engineer.
+Instead, you appear to be deliberately positioning yourself at the intersection of technology, product, and business.
+The type of work that consistently excites you involves:
+•	defining product direction rather than simply implementing features 
+•	understanding customer behaviour through analytics 
+•	designing systems that support better decision-making 
+•	working closely with engineering while remaining connected to business strategy 
+•	balancing technical feasibility with commercial impact 
+In many ways, you're moving toward becoming someone who can comfortably operate across engineering, product, finance, and executive stakeholders.
+________________________________________
+Areas You're Actively Developing
+You're intentionally investing in several capabilities that complement one another rather than treating them as isolated skills.
+These include:
+•	Product management and product strategy. 
+•	Enterprise software architecture. 
+•	Product analytics and telemetry design. 
+•	Financial and commercial reasoning developed through Corporate Development. 
+•	Executive communication and stakeholder management. 
+•	Technical decision-making, particularly around trade-offs, scalability, and maintainability. 
+The common thread across all of these is that you're developing the ability to translate between technical implementation and business outcomes.
+

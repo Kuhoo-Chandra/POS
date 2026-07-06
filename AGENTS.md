@@ -89,6 +89,9 @@ Form follows function; it is never one global style choice.
 - Never promote a raw, unsynthesized idea straight to canonical form. Convert it into a principle, decision, lesson, or framework first. An unsynthesized fragment in canonical knowledge is exactly the random, low-signal context this system is designed to prevent.
 - Length is never the target metric. Self-containment is. A note is complete when someone with zero other context could understand the claim and its reasoning without opening another note — even though its links to other notes still exist.
 
+## Raw source material
+Raw, unsynthesized input (context profiles, conversation exports, any unprocessed text) is archived verbatim in a `sources/` folder at repo root before any processing touches it — never written directly as canonical content, and never treated as retrievable knowledge in its own right. It exists only so every canonical note's `source` field can point to something real. When ingesting any raw material, decompose it into atomic canonical notes — one concept per note, never one large note per profile or per document — and always show the proposed list of notes for approval before writing any files.
+
 ## Explicit anti-patterns — do not do these
 - Do not build the AI agent layer before there is canonical content worth retrieving.
 - Do not use multiple LLM "QA agents" to do what one deterministic validation script and one human review pass can do more reliably.
@@ -97,6 +100,9 @@ Form follows function; it is never one global style choice.
 - Do not treat semantic similarity as if it were an authored dependency relationship.
 - Do not fragment causal reasoning into bullets.
 - Do not canonicalize raw, unsynthesized ideas.
+
+## Examples vs. rules — a labeling convention, not a suggestion
+Any number, count, or specific instance appearing anywhere in this repository's specs is illustrative unless a sentence explicitly states it is a fixed constraint. When writing or editing specs, tag every concrete example this way: state the actual rule first, in the abstract, then follow it with "for example" or "illustrative" before any specific number or instance. Never let a number sit next to a rule with nothing distinguishing "this is the constraint" from "this is one way of satisfying it" — a bare number reads as a threshold whether or not it was meant as one. If you encounter an existing number in any spec file with no such label, treat it as illustrative by default, not binding, and flag it for a label fix rather than silently enforcing it as a rule.
 
 ## Your operating rule
 When in doubt, default to the smallest, most reversible action that satisfies the Must-haves for the current phase. Flag any proposed departure from this prompt before acting on it — do not silently expand scope.
