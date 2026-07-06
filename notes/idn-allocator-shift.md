@@ -2,18 +2,20 @@
 id: idn-allocator-shift
 type: Identity
 domain: identity
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Personal Ventures & Thought-Process.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[idn-evolution-2024-2026]]", "[[frw-four-asset-flywheel]]", "[[idn-decisions-via-structure]]"]
+related: ["[[idn-evolution-2024-2026]]", "[[frw-four-asset-flywheel]]", "[[idn-decisions-via-structure]]", "[[idn-allocator-shift-r2]]"]
 depends_on: []
 tags: [allocator, systems-design, integration]
 ---
 
 # The allocator shift: from doing the work to designing the system
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[idn-allocator-shift-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note records the identity shift underway as of 2026, so that time-allocation decisions are made in the new mode deliberately instead of defaulting back to the old one.

@@ -8,7 +8,7 @@ created: 2026-07-06
 updated: 2026-07-06
 version: 1
 source: "sources/Professional Profile.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[frw-communication-quality]]", "[[idn-communication-is-leverage]]"]
+related: ["[[frw-communication-quality-r2]]", "[[frw-communication-is-leverage]]"]
 depends_on: []
 tags: [communication, stakeholder-updates, structure]
 ---
@@ -16,7 +16,7 @@ tags: [communication, stakeholder-updates, structure]
 # The four-part structure for stakeholder and decision communication
 
 ## Purpose
-This framework is the structural template I default to for stakeholder updates, design proposals, project summaries, performance reviews, and executive communications, distinct from [[frw-communication-quality]]'s diagnostics — that framework tests whether an explanation is already clear, while this one is the shape I build the explanation in before testing it.
+This framework is the structural template I default to for stakeholder updates, design proposals, project summaries, performance reviews, and executive communications, distinct from [[frw-communication-quality-r2]]'s diagnostics — that framework tests whether an explanation is already clear, while this one is the shape I build the explanation in before testing it.
 
 ## Summary
 Good work should be easy to explain, and the explanation that makes it easy has a consistent four-part shape: start with the business problem, explain why a particular decision was made, outline what changed, and conclude with the expected impact. I have repeatedly rejected language that sounds impressive but obscures meaning in favor of this structure.
@@ -28,7 +28,7 @@ The four parts are genuinely parallel, sequential components of one communicatio
 This applies to any communication whose purpose is to move a decision or build shared understanding with a stakeholder who wasn't in the room for the technical work — executive updates, design proposals, performance reviews. It misleads as a template for pure technical documentation aimed at implementers, where the reader already shares the business context and needs implementation detail instead of a business-problem framing; forcing that shape there adds noise rather than removing it.
 
 ## Applications
-See [[les-corp-dev-shifted-decision-lens]] for the mental-model shift that made this structure necessary, and [[idn-communication-is-leverage]] for the belief that communication itself is leverage rather than overhead.
+See [[les-corp-dev-shifted-decision-lens]] for the mental-model shift that made this structure necessary, and [[frw-communication-is-leverage]] for the belief that communication itself is leverage rather than overhead.
 
 ## Questions this note answers
 - What structure do I default to when writing a stakeholder update, design proposal, or executive communication?

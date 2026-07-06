@@ -8,7 +8,7 @@ created: 2026-07-06
 updated: 2026-07-06
 version: 1
 source: "sources/Personal Ventures & Thought-Process.txt — category-level only; no specific product named in the source"
-related: ["[[proj-ventures-portfolio]]", "[[frw-products-quietly-teach]]"]
+related: ["[[proj-ventures-portfolio]]", "[[frw-products-quietly-teach-r2]]"]
 depends_on: []
 tags: [knowledge-systems, decision-support, category, idea-stage]
 ---

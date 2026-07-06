@@ -2,18 +2,20 @@
 id: frw-four-asset-flywheel
 type: Framework
 domain: frameworks
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Personal Ventures & Thought-Process.txt — AI-synthesized profile; the model is the source's construction, endorsed as useful 2026-07"
-related: ["[[frw-stacked-leverage]]", "[[idn-allocator-shift]]"]
+related: ["[[frw-stacked-leverage]]", "[[idn-allocator-shift]]", "[[frw-four-asset-flywheel-r2]]"]
 depends_on: []
 tags: [portfolio, assets, flywheel]
 ---
 
 # The four-asset flywheel
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[frw-four-asset-flywheel-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This framework organizes my venture and wealth-building activity into four asset classes and models how they feed each other, so that individual projects can be evaluated by their position in the system rather than in isolation.

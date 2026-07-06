@@ -25,7 +25,7 @@ The aspiration: long-form writing — books, essays, possibly newsletters — wh
 The value logic is [[prf-assets-over-outputs]] in its purest form: writing is one-time effort with indefinite return, and it doubles as the public face of the framework-building I already do privately — this vault's frameworks are, in effect, the raw material. The Stage 4 forecast positions long-form writing as one of the portfolio's pillars.
 
 ## Current state
-Nothing shipped, nothing drafted, no medium chosen. The honest reading: this is a direction with strong fit to my identity (translator hypothesis, framework instinct) and zero execution evidence. The first real test will be whether any single piece — one essay, one chapter — actually ships, because per the standards-vs-shipping tension in [[idn-blind-spots]], writing is exactly where perfectionism is most likely to block publication.
+Nothing shipped, nothing drafted, no medium chosen. The honest reading: this is a direction with strong fit to my identity (translator hypothesis, framework instinct) and zero execution evidence. The first real test will be whether any single piece — one essay, one chapter — actually ships, because per the standards-vs-shipping tension in [[idn-blind-spots-r2]], writing is exactly where perfectionism is most likely to block publication.
 
 ## Key decisions and lessons
 None yet; the first Decision note (choice of medium, venue, or first piece) should link here and will move this project out of draft.

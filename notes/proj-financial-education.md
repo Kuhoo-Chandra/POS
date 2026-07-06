@@ -8,7 +8,7 @@ created: 2026-07-06
 updated: 2026-07-06
 version: 1
 source: "sources/Personal Ventures & Thought-Process.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[idn-translator-strength]]", "[[frw-products-quietly-teach]]", "[[proj-ventures-portfolio]]"]
+related: ["[[qst-translator-strength-unclaimed]]", "[[frw-products-quietly-teach-r2]]", "[[proj-ventures-portfolio]]"]
 depends_on: []
 tags: [investing, education, book, intellectual-asset]
 ---
@@ -25,10 +25,10 @@ The problem: traditional financial education is outdated and gatekept — it opt
 The book's positioning is deliberate and defines success: explicitly not the definitive investing book, but the approachable one — humor, storytelling, everyday analogies, beginner comfort first — serving the confused-beginner segment that institutional and technical texts exclude. Its economics are classic intellectual-asset leverage: one authoring effort, compounding downstream value. It is done well if a beginner finishes it feeling confident rather than lectured.
 
 ## Current state
-As of 2026-07: no shipped or drafted deliverable is recorded; what exists is a stable problem statement, a positioning choice, and years of motivation. The gap between motivation-stability and building-time is itself information — per [[idn-blind-spots]], the standards-vs-shipping tension is the likely mechanism, and this project is probably where that tension will be most visible.
+As of 2026-07: no shipped or drafted deliverable is recorded; what exists is a stable problem statement, a positioning choice, and years of motivation. The gap between motivation-stability and building-time is itself information — per [[idn-blind-spots-r2]], the standards-vs-shipping tension is the likely mechanism, and this project is probably where that tension will be most visible.
 
 ## Key decisions and lessons
-The choice to compete on approachability rather than authority is the project's founding decision and follows [[frw-communication-quality]]: the segment is underserved precisely because most authors optimize for sounding expert. If the [[idn-translator-strength]] hypothesis is true, this project is its natural proving ground.
+The choice to compete on approachability rather than authority is the project's founding decision and follows [[frw-communication-quality-r2]]: the segment is underserved precisely because most authors optimize for sounding expert. If the [[qst-translator-strength-unclaimed]] hypothesis is true, this project is its natural proving ground.
 
 ## Questions this note answers
 - What is my longest-running venture idea and what problem does it attack?

@@ -8,7 +8,7 @@ created: 2026-07-06
 updated: 2026-07-06
 version: 1
 source: "sources/Health, Fitness & Lifestyle Profile.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[idn-decisions-via-structure]]", "[[idn-recurring-thought-patterns]]"]
+related: ["[[idn-decisions-via-structure-r2]]", "[[idn-recurring-thought-patterns-r2]]"]
 depends_on: []
 tags: [health, systems-thinking, evidence]
 ---
@@ -22,7 +22,7 @@ This note records the one clear pattern in how I relate to health, so that healt
 When health comes up at all, I frame it as a performance problem — identifying a capability, understanding the underlying mechanism, and building a repeatable system to improve it — rather than in emotional or aesthetic terms. I don't talk about "getting motivated," "cheat meals," or a "summer body"; my one explicit health request (a cognitive-performance commute plan, [[proj-cognitive-performance-commute-plan]]) was framed entirely around improving a measurable capability.
 
 ## Core Content
-This is not a health-specific trait but the same general pattern — evidence over trends, systems over willpower, sustainability over intensity — that already governs how I approach learning, career planning, and communication, instantiated here in a domain I otherwise discuss rarely; [[idn-recurring-thought-patterns]] already names the desire for coherence across life domains including health, and this note is the concrete confirmation that the pattern actually transfers rather than staying theoretical. The mechanism is the same as [[idn-decisions-via-structure]] applied to a new domain: I ask why something works and what the trade-offs are before committing to it, and I prefer a system that makes the right behavior easier over relying on discipline in the moment. I hold this at medium confidence specifically because the evidentiary base is thin — health has not been a central topic across my conversations — so the pattern is inferred from a small number of data points rather than the dense evidence behind similar claims in career or learning.
+This is not a health-specific trait but the same general pattern — evidence over trends, systems over willpower, sustainability over intensity — that already governs how I approach learning, career planning, and communication, instantiated here in a domain I otherwise discuss rarely; [[idn-recurring-thought-patterns-r2]] already names the desire for coherence across life domains including health, and this note is the concrete confirmation that the pattern actually transfers rather than staying theoretical. The mechanism is the same as [[idn-decisions-via-structure-r2]] applied to a new domain: I ask why something works and what the trade-offs are before committing to it, and I prefer a system that makes the right behavior easier over relying on discipline in the moment. I hold this at medium confidence specifically because the evidentiary base is thin — health has not been a central topic across my conversations — so the pattern is inferred from a small number of data points rather than the dense evidence behind similar claims in career or learning.
 
 ## Questions this note answers
 - How do I actually think about health, to the extent I've discussed it at all?

@@ -2,18 +2,20 @@
 id: frw-stacked-leverage
 type: Framework
 domain: frameworks
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Personal Ventures & Thought-Process.txt — the term is the source's label for an observed pattern, adopted knowingly 2026-07"
-related: ["[[idn-leverage-over-career]]", "[[frw-four-asset-flywheel]]"]
+related: ["[[idn-leverage-over-career]]", "[[frw-four-asset-flywheel]]", "[[frw-stacked-leverage-r2]]"]
 depends_on: []
 tags: [leverage, strategy, compounding]
 ---
 
 # Stacked leverage
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[frw-stacked-leverage-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This framework names the strategy of combining multiple leverage types at once, so that it can be applied deliberately rather than remaining an unexamined instinct.

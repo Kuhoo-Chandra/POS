@@ -2,18 +2,20 @@
 id: idn-translator-strength
 type: Identity
 domain: identity
-status: draft
+status: deprecated
 confidence: low
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Personal Ventures & Thought-Process.txt — flagged by the source as a blind spot, recorded as a hypothesis 2026-07"
-related: ["[[idn-simplifier-of-complexity]]", "[[frw-products-quietly-teach]]"]
+related: ["[[idn-simplifier-of-complexity]]", "[[frw-products-quietly-teach]]", "[[qst-translator-strength-unclaimed]]"]
 depends_on: []
 tags: [translation, education, hypothesis]
 ---
 
 # Hypothesis: "translator" is a core strength I don't claim
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[qst-translator-strength-unclaimed]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note records a hypothesis about my own identity that I haven't yet accepted or rejected, so it can be tested against evidence instead of being forgotten.

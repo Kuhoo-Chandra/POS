@@ -2,18 +2,20 @@
 id: idn-venture-vision-hypothesis
 type: Identity
 domain: identity
-status: draft
+status: deprecated
 confidence: low
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Personal Ventures & Thought-Process.txt — explicitly the source's synthesis, arrived at by pattern-matching decisions while ignoring stated goals"
-related: ["[[idn-operating-philosophy]]"]
+related: ["[[idn-operating-philosophy]]", "[[qst-venture-vision-hypothesis]]"]
 depends_on: ["[[proj-ventures-portfolio]]"]
 tags: [vision, north-star, hypothesis, revealed-values]
 ---
 
 # Venture vision (hypothesis): systems that increase human capability, owned long-term
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[qst-venture-vision-hypothesis]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note records the candidate unifying statement for all my venture activity, held explicitly as a hypothesis to be tested against future choices — not as a settled mission.

@@ -2,18 +2,20 @@
 id: frw-products-quietly-teach
 type: Framework
 domain: frameworks
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Personal Ventures & Thought-Process.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[idn-translator-strength]]", "[[prf-elegant-invisible-work]]"]
+related: ["[[idn-translator-strength]]", "[[prf-elegant-invisible-work]]", "[[frw-products-quietly-teach-r2]]"]
 depends_on: []
 tags: [product-design, education, decision-support]
 ---
 
 # The best products quietly teach
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[frw-products-quietly-teach-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This design principle governs how education should appear in anything I build, and corrects a specific mistake I'm prone to: treating "product" and "education" as separate buckets.

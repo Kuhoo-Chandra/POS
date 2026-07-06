@@ -8,7 +8,7 @@ created: 2026-07-06
 updated: 2026-07-06
 version: 1
 source: "sources/Professional Profile.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[idn-leverage-over-career]]", "[[idn-operating-above-level]]"]
+related: ["[[idn-leverage-over-career-r2]]", "[[idn-operating-above-level-r2]]"]
 depends_on: []
 tags: [career-direction, generalist, vision]
 ---
@@ -16,7 +16,7 @@ tags: [career-direction, generalist, vision]
 # I'm positioning toward operating across engineering, product, finance, and executives — not toward being the strongest individual engineer
 
 ## Purpose
-This note records an explicit career-direction claim, distinct from the career-stage tension in [[idn-operating-above-level]], so that role and opportunity evaluation can be checked against where I'm actually trying to end up, not just how I currently operate.
+This note records an explicit career-direction claim, distinct from the career-stage tension in [[idn-operating-above-level-r2]], so that role and opportunity evaluation can be checked against where I'm actually trying to end up, not just how I currently operate.
 
 ## Summary
 As of mid-2026 my long-term ambition is not to become the strongest individual software engineer. I am deliberately positioning myself at the intersection of technology, product, and business, with the aim of becoming someone who can comfortably operate across engineering, product, finance, and executive stakeholders simultaneously, rather than someone who has maximized depth in any single one of those functions.
