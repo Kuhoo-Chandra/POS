@@ -2,18 +2,20 @@
 id: frw-opportunity-filter
 type: Framework
 domain: frameworks
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Financial Operating System.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[idn-leverage-over-career-r2]]", "[[idn-recurring-thought-patterns-r2]]"]
+related: ["[[idn-leverage-over-career-r2]]", "[[idn-recurring-thought-patterns-r2]]", "[[frw-opportunity-filter-r2]]"]
 depends_on: []
 tags: [opportunity-evaluation, leverage, filters]
 ---
 
 # The opportunity filter: seven questions, asked before emotion
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[frw-opportunity-filter-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This framework is the specific checklist I apply when screening a new opportunity — a job, investment, project, or venture — so opportunity evaluation stays structured rather than reactive to short-term excitement.

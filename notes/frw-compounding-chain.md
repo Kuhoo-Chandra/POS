@@ -2,18 +2,20 @@
 id: frw-compounding-chain
 type: Framework
 domain: frameworks
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Financial Operating System.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[frw-stacked-leverage-r2]]", "[[frw-communication-is-leverage]]"]
+related: ["[[frw-stacked-leverage-r2]]", "[[frw-communication-is-leverage]]", "[[frw-compounding-chain-r2]]"]
 depends_on: []
 tags: [compounding, causal-chain, leverage]
 ---
 
 # The compounding chain: communication to better decisions
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[frw-compounding-chain-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This framework names a specific causal sequence I seem to believe in, distinct from [[frw-stacked-leverage-r2]]'s claim that leverage types multiply when combined — this framework instead claims a fixed order in which one gain unlocks the next.

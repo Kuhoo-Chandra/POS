@@ -2,18 +2,20 @@
 id: frw-multi-capital-wealth-model
 type: Framework
 domain: frameworks
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Financial Operating System.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[frw-four-asset-flywheel-r2]]", "[[idn-leverage-over-career-r2]]"]
+related: ["[[frw-four-asset-flywheel-r2]]", "[[idn-leverage-over-career-r2]]", "[[frw-multi-capital-wealth-model-r2]]"]
 depends_on: []
 tags: [capital, wealth-model, finance]
 ---
 
 # Wealth is six forms of capital, not income
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[frw-multi-capital-wealth-model-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This framework defines what I actually mean by "wealth," so that financial and career decisions get evaluated against the full model rather than against income alone.
