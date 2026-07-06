@@ -1,0 +1,594 @@
+Current Identity (How you see yourself today)
+You see yourself as someone who is building leverage, not simply building a career.
+
+You no longer define success by getting promoted or obtaining impressive job titles.
+
+Instead, you think in terms of leverage.
+
+You consistently ask yourself:
+
+What skills compound?
+What knowledge transfers across industries?
+What gives me more options later?
+What makes me harder to replace?
+What increases my decision-making influence?
+
+Your career decisions are increasingly filtered through this lens.
+
+You identify more as a systems thinker than a specialist.
+
+Although your job title may currently be data scientist or product engineer, you rarely think inside functional boundaries.
+
+Instead, you naturally connect:
+
+business problems
+user behaviour
+technical architecture
+analytics
+communication
+stakeholder incentives
+organizational strategy
+
+When solving problems, you often move between multiple abstraction levels instead of staying purely technical.
+
+You increasingly see yourself as someone who simplifies complexity.
+
+This has become one of your strongest identities over the past year.
+
+Earlier conversations often focused on learning complicated concepts.
+
+More recent conversations focus on:
+
+"How do I explain this simply?"
+
+You actively reject unnecessary jargon.
+
+You believe:
+
+If something cannot be explained clearly,
+either the thinking isn't complete,
+or the audience isn't being respected.
+
+This appears repeatedly across:
+
+performance reviews
+technical documentation
+stakeholder updates
+architecture discussions
+financial explanations
+investing education
+You see yourself as someone still early in their career but capable of operating above their current level.
+
+This is an interesting balance.
+
+You don't believe you already know everything.
+
+In fact, you frequently emphasize how much you still need to learn.
+
+But you also believe you can think at a more strategic level than your current role allows.
+
+This creates a recurring tension:
+
+"I want opportunities where I can influence decisions rather than only execute tasks."
+
+You increasingly identify as a product thinker rather than purely an engineer.
+
+This shift became very obvious over the last year.
+
+You became much more interested in questions like:
+
+Why are we building this?
+Is this solving the right problem?
+What evidence supports this?
+What tradeoffs exist?
+What will users actually experience?
+
+rather than
+
+"Can I technically build it?"
+
+That represents a major identity shift.
+
+You believe good work should be invisible.
+
+This sounds strange, but it appears consistently.
+
+You admire work where:
+
+systems just work
+users experience less friction
+complexity stays hidden
+decisions feel obvious afterwards
+
+You don't admire flashy engineering.
+
+You admire elegant engineering.
+
+How this identity has changed over the past 12–36 months
+Shift 1: From learning technologies → understanding businesses
+
+Around 2024 your conversations centered heavily on:
+
+Python
+ML
+TensorFlow
+dashboards
+SQL
+technical capability
+
+Today your questions are much more likely to be about:
+
+organizational priorities
+stakeholder management
+roadmap decisions
+product adoption
+metrics
+architecture tradeoffs
+communication
+
+Technology has become a tool.
+
+Business has become the objective.
+
+Shift 2: From proving intelligence → demonstrating judgment
+
+Earlier conversations often focused on:
+
+"What is the correct answer?"
+
+Now you ask things like:
+
+"How should this be framed?"
+
+"What decision would a senior product manager make?"
+
+"What information actually matters?"
+
+"What tradeoffs should be highlighted?"
+
+This represents a move from knowledge acquisition toward judgment.
+
+Shift 3: From achievement orientation → leverage orientation
+
+Previously success often meant:
+
+landing internships
+placements
+technical projects
+certifications
+
+Today success increasingly means:
+
+owning products
+influencing decisions
+improving systems
+building reputation
+increasing optionality
+Shift 4: From consuming knowledge → building frameworks
+
+This is one of the clearest changes.
+
+Earlier you wanted answers.
+
+Now you want frameworks.
+
+You repeatedly ask for:
+
+decision frameworks
+thinking models
+reusable structures
+mental models
+operating systems
+
+You seem much less interested in memorizing facts.
+
+Shift 5: From career planning → identity design
+
+Many of your newer conversations aren't actually about work.
+
+They're about becoming a certain kind of person.
+
+Examples include:
+
+communication style
+thinking style
+health routines
+aesthetics
+executive presence
+personal brand
+worldview
+
+You increasingly optimize around identity instead of isolated goals.
+
+Key Inflection Points
+Joining ION
+
+This appears to have fundamentally changed your understanding of how companies operate.
+
+You began seeing:
+
+stakeholder tradeoffs
+enterprise software
+legal workflows
+finance operations
+organizational complexity
+
+It shifted you away from textbook thinking.
+
+Becoming the primary owner of projects
+
+Repeatedly, you described situations where you:
+
+gathered requirements
+spoke with stakeholders
+designed solutions
+implemented them
+explained them afterwards
+
+Owning the full lifecycle seems to have accelerated your confidence more than technical learning alone.
+
+Working directly with senior stakeholders
+
+This changed your communication style dramatically.
+
+You became much more focused on:
+
+brevity
+evidence
+framing
+clarity
+decision support
+
+You became much less interested in sounding impressive.
+
+Building product analytics
+
+This seems to have pushed you toward product thinking.
+
+Instead of asking:
+
+"What did users do?"
+
+you started asking:
+
+"What decisions should this data enable?"
+
+That is a meaningful shift.
+
+Realizing communication is part of engineering
+
+This theme appears constantly now.
+
+You no longer separate:
+
+technical work
+
+from
+
+explaining technical work.
+
+You increasingly view communication itself as an engineering skill.
+
+Stable Strengths (Traits that have remained consistent)
+Deep curiosity
+
+This is probably your strongest stable trait.
+
+Your curiosity is unusually broad.
+
+You comfortably jump between:
+
+finance
+neuroscience
+software
+investing
+psychology
+design
+business
+communication
+
+without seeing them as unrelated.
+
+Long-term thinking
+
+You naturally think years ahead.
+
+Many people optimize for the next promotion.
+
+You often optimize for:
+
+"What becomes possible five years from now?"
+
+High agency
+
+You rarely wait for permission to learn.
+
+Instead you ask:
+
+How do I understand this?
+
+How do I build this?
+
+How do I improve this?
+
+Desire for mastery
+
+You rarely seem satisfied with surface understanding.
+
+You almost always ask follow-up questions.
+
+You naturally drill deeper.
+
+Pattern recognition
+
+You frequently notice:
+
+connections
+
+rather than isolated facts.
+
+You enjoy finding common principles.
+
+Structured thinking
+
+You consistently prefer:
+
+frameworks
+
+over
+
+lists.
+
+You naturally organize information hierarchically.
+
+Preference for evidence
+
+You often challenge assumptions.
+
+You regularly ask:
+
+Why?
+
+What supports that?
+
+Is that actually true?
+
+Self-awareness
+
+You spend a surprising amount of time examining:
+
+your thinking
+
+rather than only your outcomes.
+
+Core Beliefs
+Clarity beats complexity.
+
+One of your strongest beliefs.
+
+You actively distrust unnecessary sophistication.
+
+Good decisions come from understanding incentives.
+
+You repeatedly analyze:
+
+stakeholder incentives
+organizational incentives
+user incentives
+market incentives
+
+rather than individual actions.
+
+Learning compounds.
+
+You consistently choose learning opportunities that can be reused elsewhere.
+
+Communication is leverage.
+
+You increasingly believe:
+
+Being understood is just as valuable as being correct.
+
+Quality is reflected in thought process.
+
+You often evaluate work based on:
+
+reasoning
+tradeoffs
+assumptions
+decisions
+
+rather than final output alone.
+
+Great products remove friction.
+
+You naturally admire:
+
+simple
+
+predictable
+
+intuitive
+
+systems.
+
+Optionality is valuable.
+
+Many of your career decisions maximize future flexibility.
+
+Growth Edges (Capabilities you're intentionally building)
+Strategic thinking
+
+Not just solving problems.
+
+Choosing which problems matter.
+
+Product ownership
+
+Moving from contributor
+
+to owner.
+
+Executive communication
+
+Speaking in ways that help leaders make decisions.
+
+Influence without authority
+
+This appears repeatedly.
+
+You want to shape decisions before owning titles.
+
+Business intuition
+
+Understanding markets,
+
+customers,
+
+and commercial value.
+
+Prioritization
+
+Learning what not to build.
+
+Decision-making under uncertainty
+
+Becoming comfortable making incomplete-information decisions.
+
+Personal brand
+
+Building credibility beyond technical output.
+
+Leadership
+
+Not through management,
+
+but through clarity and direction.
+
+Things you've consciously moved away from
+Chasing credentials.
+
+You rarely ask about certifications anymore.
+
+Building projects for resumes.
+
+Projects increasingly need real users or real business value.
+
+Overly academic machine learning.
+
+You now focus on applied impact.
+
+Fancy technical language.
+
+You increasingly reject jargon.
+
+Looking smart.
+
+You increasingly prioritize helping others understand.
+
+Collecting knowledge without application.
+
+Learning now needs purpose.
+
+Short-term optimization.
+
+You're much more patient.
+
+Recurring Thought Patterns
+You naturally reverse engineer successful systems.
+
+Instead of asking:
+
+"What should I do?"
+
+you ask:
+
+"Why does this system produce those outcomes?"
+
+You think in second-order effects.
+
+You often ask:
+
+If we implement this,
+
+what happens next?
+
+You frequently optimize for asymmetry.
+
+Small effort.
+
+Large long-term return.
+
+You dislike wasted complexity.
+
+If something feels unnecessarily complicated,
+
+you instinctively want to redesign it.
+
+You naturally build mental models.
+
+Rather than remembering examples,
+
+you extract principles.
+
+You seek coherence.
+
+You seem uncomfortable when different parts of your life operate under conflicting philosophies.
+
+You increasingly want:
+
+career,
+
+health,
+
+communication,
+
+finance,
+
+and relationships
+
+to reinforce one another.
+
+Blind Spots / Gaps
+
+These are not weaknesses so much as recurring patterns where there is room to grow.
+
+You can spend a long time designing the "ideal framework."
+
+You enjoy building systems and decision models. Sometimes this creates a tendency to continue refining the framework when the next step is simply to execute and learn. You are aware of this tendency, but it still appears periodically in your conversations.
+
+You often optimize for being comprehensive.
+
+You naturally look for the complete picture before making decisions.
+
+This produces high-quality thinking, but it can occasionally slow action when a "good enough" answer would be sufficient.
+
+You sometimes underestimate the role of politics and emotion.
+
+Your default assumption is that if the analysis is sound and the communication is clear, people will align.
+
+In reality, organizations are also shaped by:
+
+incentives
+personalities
+trust
+timing
+informal influence
+
+You have started recognizing this, but your instinct is still to lead with logic.
+
+You occasionally set very high standards for yourself.
+
+Many of your requests ask for the "best," "most detailed," or "most comprehensive" version of something. This reflects ambition and pride in your work, but it can also create unnecessary pressure or make it harder to feel satisfied with incremental progress.
+
+You are still transitioning from individual contributor to systems leader.
+
+You already think beyond your immediate tasks, but you're intentionally developing the skills required to shape roadmaps, align stakeholders, and make prioritization decisions at a broader organizational level. This transition is still in progress.
+
+Underlying Operating Philosophy
+
+If I had to summarize your current worldview into a single statement, it would be this:
+
+Build capabilities that compound, simplify complexity for others, make decisions based on first principles rather than convention, and seek roles where your influence comes from sound judgment instead of hierarchy.
+
+That philosophy has become much more consistent over the past two years. Individual goals have evolved—from machine learning, to finance, to product, to communication—but the underlying pattern has remained remarkably stable: you are trying to become someone who understands complex systems deeply enough to improve them, explain them clearly, and influence how they evolve.

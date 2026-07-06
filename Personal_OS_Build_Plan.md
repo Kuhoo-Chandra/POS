@@ -34,7 +34,7 @@ The MVP is **not** the AI agent. The MVP is: *can I create a note, classify it w
 | Must | Metadata schema (frontmatter fields finalized) |
 | Must | Git repo + private GitHub remote |
 | Must | Obsidian vault pointed at repo |
-| Must | 5 note templates (one per core type) |
+| Must | Note templates covering each structural type defined in the taxonomy (illustrative count — the constraint is coverage, not a specific number) |
 | Must | Category taxonomy (life domains) defined |
 | Should | Dataview plugin installed + 2 working queries |
 | Should | Pre-commit schema validation script |
@@ -120,7 +120,7 @@ Because `frameworks` and `decisions` are cross-cutting `type`s rather than domai
 - Finalize schema above, set up vault + git + GitHub remote
 - Build 5 templates (Templater plugin enforces schema on note creation)
 - Migrate 10–15 seed notes across domains to validate the schema holds up under real content
-- **Acceptance criteria:** 15 notes exist, all schema-valid, at least 10 cross-links exist, zero orphans
+- **Acceptance criteria (illustrative shape, not a target count):** the seed batch has at least a small number of schema-valid notes with real cross-links between them and zero orphans — the actual constraint is "schema-valid and relationally connected," not any specific note or link count.
 
 ### Next — Phase 1–2: Capture Discipline + Relational Integrity (ongoing, 4–6 weeks)
 - Stand up a `/inbox/` capture zone (type: Capture, explicitly out-of-scope for canonical per your own System Boundaries section)
@@ -180,7 +180,7 @@ This graduated from a preference to a **hard constraint** once scoped: the syste
 1. Install Claude Code on personal hardware. Init a fresh git repo there, add the GitHub remote.
 2. Drop a brief into the repo root (see `AGENTS.md`, provided as a companion file) — this is what Fable reads at the start of every session so scope doesn't drift across sessions.
 3. In Claude Code, set the model to Fable 5 (`claude-fable-5`) for this build.
-4. Run **Phase 0 as one sprint**: ask Fable to scaffold the folder structure, the 5 note templates, the YAML schema enforcement (Templater), and the pre-commit validation script — committed to a feature branch, not `main`.
+4. Run **Phase 0 as one sprint**: ask Fable to scaffold the folder structure, one note template per structural type, the YAML schema enforcement, and the pre-commit validation script — committed to a feature branch, not `main`.
 5. **You review the branch before merge.** This is the actual data-quality gate — not a 4th QA agent, a human PR review, exactly like your Git version layer already implies. Fable checking its own work is a first pass, not a replacement for this.
 6. Repeat per phase/epic from the roadmap in Section 6 — each phase is a sprint Fable executes, checkpointed by commits, gated by your review before merge.
 
