@@ -27,6 +27,7 @@ enums:
     - Preference
     - Person
     - Reference
+    - Question
   status:
     - draft
     - active

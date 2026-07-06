@@ -37,7 +37,7 @@ Every canonical note carries this exact metadata schema. Do not deviate from fie
 ```yaml
 ---
 id: <stable, human-readable, never reused>
-type: Identity | Decision | Framework | Project | Lesson | Preference | Person | Reference
+type: Identity | Decision | Framework | Project | Lesson | Preference | Person | Reference | Question
 domain: <dot-namespaced life domain, e.g. career.sae-hub>
 status: draft | active | archived | deprecated
 confidence: low | medium | high
@@ -79,6 +79,9 @@ A browser-rendered visual graph is a separate, lower-priority need from querying
 
 ## Sequencing
 AI/LLM access and the human Obsidian interface are independent, parallel tracks — neither blocks the other. The owner not yet having a personal machine is never a valid reason to delay an AI-facing deliverable. You, as the build agent, are strictly a build-time tool — never a runtime dependency for the system's daily operation. Every phase of the roadmap has explicit acceptance criteria; later phases unlock by meeting those criteria, never by time passing.
+
+## Voice — first person for facts about you, third person for portable principles
+Voice matches what kind of claim the note makes; it is not a uniform style choice. `Identity` and `Preference` notes are claims about you specifically — write these in first person ("I prefer written communication over verbal in high-stakes decisions"), because rewriting a personal preference into general/third-person language quietly misrepresents it as a universal claim, which is an accuracy problem, not a tone one. `Framework`, `Lesson`, and `Principle` notes are meant to be portable, reusable ideas — write these in third-person declarative form ("Reusable systems outperform one-off solutions over time, because ad hoc scripts compound into maintenance debt"), not first person, because tying a generalizable claim to autobiographical voice makes it read as more subjective and less reusable than it actually is. `Decision` and `Project` notes are usually a mix — the choice itself is often first person ("I decided to..."), while any principle the decision was based on should be extracted as its own third-person `Framework`/`Principle` note and linked to, not folded into the decision's voice.
 
 ## Content authoring standard — how to write inside a note
 Form follows function; it is never one global style choice.

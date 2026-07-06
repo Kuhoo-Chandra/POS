@@ -10,7 +10,7 @@ roadmap live in [Personal_OS_Build_Plan.md](Personal_OS_Build_Plan.md).
 | Path | Role |
 |---|---|
 | `notes/` | All canonical notes, flat. Organization comes from frontmatter (`type` × `domain`), never from folders. |
-| `templates/` | One template per structural type (8). Copy one to start a note, or use Obsidian's core Templates feature (already pointed here). |
+| `templates/` | One template per structural type (currently 9 — illustrative, tracks the type enum in `schema/schema.yaml`, not a fixed count). Copy one to start a note, or use Obsidian's core Templates feature (already pointed here). |
 | `schema/` | Machine-readable schema (`schema.yaml`) and domain taxonomy (`taxonomy.yaml`) — the source of truth the validator reads. |
 | `queries/` | Dataview dashboard: notes by type/domain/status, orphan detector, derived-inverse pattern. |
 | `scripts/` | `validate_frontmatter.py` (schema gate) and `graph_query.py` (app-independent graph traversal). |
