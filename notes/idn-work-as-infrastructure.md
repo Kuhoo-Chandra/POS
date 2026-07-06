@@ -2,18 +2,20 @@
 id: idn-work-as-infrastructure
 type: Identity
 domain: career
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Cognitive Operating System.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[idn-leverage-over-career]]", "[[prf-multi-dimensional-projects]]"]
+related: ["[[idn-leverage-over-career]]", "[[prf-multi-dimensional-projects]]", "[[idn-work-as-infrastructure-r2]]"]
 depends_on: []
 tags: [work, career, platforms]
 ---
 
 # Work is infrastructure, not just income
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[idn-work-as-infrastructure-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note records how I relate to employment itself, so that role decisions and how I spend discretionary effort inside a job stay consistent with what a job is actually for in my model.

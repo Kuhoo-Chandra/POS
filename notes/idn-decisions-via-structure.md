@@ -2,18 +2,20 @@
 id: idn-decisions-via-structure
 type: Identity
 domain: identity
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Cognitive Operating System.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[idn-default-mental-process]]", "[[idn-blind-spots]]"]
+related: ["[[idn-default-mental-process]]", "[[idn-blind-spots]]", "[[idn-decisions-via-structure-r2]]"]
 depends_on: []
 tags: [decision-making, structure, tradeoffs]
 ---
 
 # I decide by reducing uncertainty through structure
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[idn-decisions-via-structure-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note records how I actually make decisions and the tradeoff discipline attached to it, so that decision support — from people or AI — can meet me in the format my judgment runs on.

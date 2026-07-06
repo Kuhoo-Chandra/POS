@@ -2,18 +2,20 @@
 id: prf-quality-bar
 type: Preference
 domain: identity
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Cognitive Operating System.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[prf-quality-is-reasoning]]", "[[frw-communication-quality]]"]
+related: ["[[prf-quality-is-reasoning]]", "[[frw-communication-quality]]", "[[prf-quality-bar-r2]]"]
 depends_on: []
 tags: [quality, standards, evaluation]
 ---
 
 # My quality bar: ten attributes
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[prf-quality-bar-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note records the stable attribute set against which I judge work across domains, complementing [[prf-quality-is-reasoning]] — that note says quality lives in the reasoning process; this one lists what the finished artifact must look like.

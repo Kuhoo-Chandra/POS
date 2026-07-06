@@ -2,18 +2,20 @@
 id: idn-money-as-freedom
 type: Identity
 domain: finance
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 2
+updated: 2026-07-07
+version: 3
 source: "sources/Cognitive Operating System.txt and sources/Financial Operating System.txt — AI-synthesized profiles from conversation history, endorsed 2026-07"
-related: ["[[idn-leverage-over-career]]", "[[idn-differentiated-risk-tolerance]]"]
+related: ["[[idn-leverage-over-career]]", "[[idn-differentiated-risk-tolerance]]", "[[idn-money-as-freedom-r2]]"]
 depends_on: []
 tags: [money, freedom, optionality]
 ---
 
 # Money represents freedom, not consumption
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[idn-money-as-freedom-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note records what money is for in my model, because that answer sits underneath every financial decision — saving rate, investment style, risk tolerance — and those decisions only cohere if the purpose is explicit.

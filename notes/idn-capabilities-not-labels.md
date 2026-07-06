@@ -2,18 +2,20 @@
 id: idn-capabilities-not-labels
 type: Identity
 domain: identity
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 2
+updated: 2026-07-07
+version: 3
 source: "sources/Cognitive Operating System.txt and sources/Personal Ventures & Thought-Process.txt — AI-synthesized profiles from conversation history, endorsed 2026-07"
-related: ["[[idn-operating-philosophy]]", "[[idn-evolution-2024-2026]]"]
+related: ["[[idn-operating-philosophy]]", "[[idn-evolution-2024-2026]]", "[[idn-capabilities-not-labels-r2]]"]
 depends_on: []
 tags: [identity-design, capabilities, titles]
 ---
 
 # I build identity around capabilities, not labels
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[idn-capabilities-not-labels-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note records how I construct identity itself, which shapes how I set goals, describe myself, and choose what to become next.

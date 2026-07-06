@@ -2,18 +2,20 @@
 id: frw-understanding-test
 type: Framework
 domain: frameworks
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Cognitive Operating System.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[idn-learning-builds-models]]", "[[idn-default-mental-process]]"]
+related: ["[[idn-learning-builds-models]]", "[[idn-default-mental-process]]", "[[frw-understanding-test-r2]]"]
 depends_on: []
 tags: [understanding, learning, epistemics]
 ---
 
 # The understanding test
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[frw-understanding-test-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This framework defines when I actually count something as understood, so that learning efforts have a finish line more honest than "I can explain it."

@@ -2,18 +2,20 @@
 id: prf-multi-dimensional-projects
 type: Preference
 domain: career
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Cognitive Operating System.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[idn-leverage-over-career]]", "[[idn-work-as-infrastructure]]"]
+related: ["[[idn-leverage-over-career]]", "[[idn-work-as-infrastructure]]", "[[prf-multi-dimensional-projects-r2]]"]
 depends_on: []
 tags: [project-selection, leverage, filters]
 ---
 
 # Projects must pay off on multiple dimensions at once
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[prf-multi-dimensional-projects-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note records my project-selection filter, so that new opportunities — at work or in personal ventures — get screened consistently rather than by enthusiasm.

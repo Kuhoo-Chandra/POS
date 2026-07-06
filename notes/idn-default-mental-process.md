@@ -2,18 +2,20 @@
 id: idn-default-mental-process
 type: Identity
 domain: identity
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Cognitive Operating System.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[frw-understanding-test]]", "[[idn-systems-thinker]]"]
+related: ["[[frw-understanding-test]]", "[[idn-systems-thinker]]", "[[idn-default-mental-process-r2]]"]
 depends_on: []
 tags: [cognition, process, framing, decomposition]
 ---
 
 # My default mental process: frame, decompose, relate, compress
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[idn-default-mental-process-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note records the sequence my thinking follows by default, so that both I and any AI reasoning over this vault can structure work with me the way I actually process it — and so I can notice when skipping a step is causing trouble.

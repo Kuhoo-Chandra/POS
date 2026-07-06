@@ -2,18 +2,20 @@
 id: frw-systems-over-motivation
 type: Framework
 domain: frameworks
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Cognitive Operating System.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[idn-recurring-thought-patterns]]"]
+related: ["[[idn-recurring-thought-patterns]]", "[[frw-systems-over-motivation-r2]]"]
 depends_on: []
 tags: [systems, habits, consistency]
 ---
 
 # Systems outperform motivation
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[frw-systems-over-motivation-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This framework captures a cross-cutting belief that shows up in my career, health, finance, and knowledge management alike: durable outcomes come from systems, not from motivation or one-off effort. It lives in this single note and gets linked from every domain that applies it.

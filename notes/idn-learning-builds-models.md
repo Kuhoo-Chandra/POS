@@ -2,18 +2,20 @@
 id: idn-learning-builds-models
 type: Identity
 domain: learning
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Cognitive Operating System.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[frw-understanding-test]]", "[[idn-evolution-2024-2026]]"]
+related: ["[[frw-understanding-test]]", "[[idn-evolution-2024-2026]]", "[[idn-learning-builds-models-r2]]"]
 depends_on: []
 tags: [learning, mental-models, compounding]
 ---
 
 # Learning is building internal models, not collecting information
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[idn-learning-builds-models-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note records what learning actually is for me, so that learning investments (courses, books, projects, conversations) can be designed and judged by the right output — models built, not information covered.
