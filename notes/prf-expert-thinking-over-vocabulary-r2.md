@@ -8,7 +8,7 @@ created: 2026-07-07
 updated: 2026-07-07
 version: 1
 source: "sources/Cognitive Operating System.txt, section 'Your Relationship With Expertise' (lines 275-301) — AI-synthesized profile endorsed 2026-07 (Pass 2 re-extraction, supersedes prf-expert-thinking-over-vocabulary)"
-related: ["[[idn-simplifier-of-complexity]]", "[[frw-communication-quality-r2]]"]
+related: ["[[idn-simplifier-of-complexity-r2]]", "[[frw-communication-quality-r2]]"]
 depends_on: []
 tags: [expertise, judgment, role-modeling]
 ---

@@ -8,7 +8,7 @@ created: 2026-07-07
 updated: 2026-07-07
 version: 1
 source: "sources/Cognitive Operating System.txt, section 'Your Psychology of Learning' (lines 251-273) — AI-synthesized profile endorsed 2026-07 (Pass 2 re-extraction, supersedes idn-learning-builds-models)"
-related: ["[[frw-understanding-test-r2]]", "[[idn-evolution-2024-2026]]"]
+related: ["[[frw-understanding-test-r2]]", "[[idn-evolution-2024-2026-r2]]"]
 depends_on: []
 tags: [learning, mental-models, compounding]
 ---

@@ -8,7 +8,7 @@ created: 2026-07-07
 updated: 2026-07-07
 version: 1
 source: "sources/Cognitive Operating System.txt — Core Principles section, 'A well-framed problem is easier to solve than a poorly framed one', endorsed 2026-07"
-related: ["[[idn-default-mental-process]]"]
+related: ["[[idn-default-mental-process-r2]]"]
 depends_on: []
 tags: [framing, problem-solving, decision-making]
 ---
