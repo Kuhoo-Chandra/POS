@@ -6,9 +6,9 @@ status: active
 confidence: medium
 created: 2026-07-06
 updated: 2026-07-06
-version: 3
-source: "sources/Current Identity.txt, sources/Cognitive Operating System.txt, and sources/Personal Ventures & Thought-Process.txt — AI-synthesized profiles from conversation history, endorsed 2026-07"
-related: ["[[idn-stable-strengths]]", "[[frw-decisions-from-incentives]]", "[[idn-operating-above-level]]"]
+version: 4
+source: "sources/Current Identity.txt, sources/Cognitive Operating System.txt, sources/Personal Ventures & Thought-Process.txt, and sources/Financial Operating System.txt — AI-synthesized profiles from conversation history, endorsed 2026-07"
+related: ["[[idn-stable-strengths]]", "[[frw-decisions-from-incentives]]", "[[idn-operating-above-level]]", "[[idn-differentiated-risk-tolerance]]"]
 depends_on: []
 tags: [blind-spots, self-model, growth]
 ---
@@ -19,7 +19,7 @@ tags: [blind-spots, self-model, growth]
 This note records the recurring gaps in my own patterns so that decisions, plans, and self-assessments can be checked against them — a blind spot that is written down and linked is at least partially defused.
 
 ## Summary
-Eight recurring patterns limit me as of mid-2026: I over-refine frameworks when I should execute; I optimize for comprehensiveness when "good enough" would unblock action; I underestimate politics and emotion in organizations; I set standards high enough to create unnecessary pressure; I can dismiss directionally useful ideas because they aren't yet stated precisely; my transition from individual contributor to systems leader is real but incomplete; my breadth of interest risks indefinite learning in place of committing to one large opportunity; and I may still narrate myself with an outdated story ("I have lots of different ideas") that no longer matches how integrated my thinking has become. These are mostly the shadow side of my strengths rather than independent flaws.
+Nine recurring patterns limit me as of mid-2026: I over-refine frameworks when I should execute; I optimize for comprehensiveness when "good enough" would unblock action; I underestimate politics and emotion in organizations; I set standards high enough to create unnecessary pressure; I can dismiss directionally useful ideas because they aren't yet stated precisely; my transition from individual contributor to systems leader is real but incomplete; my breadth of interest risks indefinite learning in place of committing to one large opportunity; I may still narrate myself with an outdated story ("I have lots of different ideas") that no longer matches how integrated my thinking has become; and because I naturally think in systems, I may underestimate the role of randomness and timing in outcomes. These are mostly the shadow side of my strengths rather than independent flaws.
 
 ## Core Content
 Each blind spot has a causal structure worth preserving, because the mechanism is what makes it detectable in the moment.
@@ -36,7 +36,9 @@ I often ask for the best, most detailed, most comprehensive version of things, w
 
 Two venture-scale patterns were added in mid-2026. Intellectual over-expansion is named as my biggest risk: genuine curiosity across many fields creates the temptation to keep learning indefinitely instead of committing sufficient time to one large opportunity — with the honest counterweight that my interests have been converging rather than expanding over the last two years, so the trend is right even though the risk stays live. And my self-narrative may lag reality: "I have lots of different ideas" was accurate around 2024, but my thinking has since integrated into one system of connected assets, and describing myself with the old story undersells the coherence to others and to myself.
 
-Finally, I already think beyond my immediate tasks, but the skills of shaping roadmaps, aligning stakeholders, and prioritizing at organizational level are still being built — the IC-to-systems-leader transition is in progress, not complete, and I should not evaluate myself as though it were finished.
+I already think beyond my immediate tasks, but the skills of shaping roadmaps, aligning stakeholders, and prioritizing at organizational level are still being built — the IC-to-systems-leader transition is in progress, not complete, and I should not evaluate myself as though it were finished.
+
+Finally, because systems thinking looks for the mechanism behind an outcome, I risk treating outcomes as more explainable than they actually are, and underestimating how much of any given result — in markets or in a career — is randomness and timing rather than a legible cause. This sits alongside, rather than inside, my differentiated risk tolerance ([[idn-differentiated-risk-tolerance]]): preferring informed conviction over speed is a sound response to irreversible risk, but it can quietly assume that enough analysis eliminates the role of luck, which even an excellent framework cannot do.
 
 ## Questions this note answers
 - What failure modes should I check a plan or decision of mine against?
