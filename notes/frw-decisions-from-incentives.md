@@ -2,18 +2,20 @@
 id: frw-decisions-from-incentives
 type: Framework
 domain: frameworks
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Current Identity.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[idn-systems-thinker]]"]
+related: ["[[idn-systems-thinker]]", "[[frw-decisions-from-incentives-r2]]"]
 depends_on: []
 tags: [incentives, decision-making, mental-model]
 ---
 
 # Good decisions come from understanding incentives
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[frw-decisions-from-incentives-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This framework captures a cross-cutting mental model I apply everywhere: analyze the incentive structure, not the individual actions it produces. It lives in this single note and is linked from every domain that uses it, never duplicated.

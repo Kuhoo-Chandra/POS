@@ -2,18 +2,20 @@
 id: idn-operating-above-level
 type: Identity
 domain: identity
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Current Identity.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[idn-product-thinker]]", "[[idn-blind-spots]]"]
+related: ["[[idn-product-thinker]]", "[[idn-blind-spots]]", "[[idn-operating-above-level-r2]]"]
 depends_on: []
 tags: [career-stage, influence, tension]
 ---
 
 # Early in career, but able to operate above my current level
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[idn-operating-above-level-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note names a live tension in how I see my career stage, so that opportunity evaluation and self-assessment both account for it honestly.

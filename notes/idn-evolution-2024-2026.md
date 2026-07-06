@@ -2,18 +2,20 @@
 id: idn-evolution-2024-2026
 type: Identity
 domain: identity
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Current Identity.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[idn-leverage-over-career]]", "[[idn-product-thinker]]"]
+related: ["[[idn-leverage-over-career]]", "[[idn-product-thinker]]", "[[idn-evolution-2024-2026-r2]]"]
 depends_on: ["[[les-inflection-points-ion-era]]"]
 tags: [evolution, trajectory, self-model]
 ---
 
 # How my identity shifted, 2024–2026
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[idn-evolution-2024-2026-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note preserves the trajectory of my identity over roughly 2024–2026, because the direction of change is itself information: it predicts where I'm heading and makes future drift or reversal visible.

@@ -2,18 +2,20 @@
 id: les-inflection-points-ion-era
 type: Lesson
 domain: career
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Current Identity.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[idn-communication-is-leverage]]", "[[idn-product-thinker]]"]
+related: ["[[idn-communication-is-leverage]]", "[[idn-product-thinker]]", "[[les-inflection-points-ion-era-r2]]"]
 depends_on: []
 tags: [ion, ownership, inflection-points]
 ---
 
 # Ownership and stakeholder exposure changed me more than technical learning
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[les-inflection-points-ion-era-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note extracts the causal lesson from the experiences that actually produced my 2024–2026 identity shifts, so future growth bets can copy the mechanism instead of the surface activity.

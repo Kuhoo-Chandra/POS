@@ -2,18 +2,20 @@
 id: idn-product-thinker
 type: Identity
 domain: identity
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 2
+updated: 2026-07-07
+version: 3
 source: "sources/Current Identity.txt and sources/Professional Profile.txt — AI-synthesized profiles from conversation history, endorsed 2026-07"
-related: ["[[idn-operating-above-level]]", "[[idn-evolution-2024-2026]]", "[[proj-sales-intelligence-app]]"]
+related: ["[[idn-operating-above-level]]", "[[idn-evolution-2024-2026]]", "[[proj-sales-intelligence-app]]", "[[idn-product-thinker-r2]]"]
 depends_on: []
 tags: [product-thinking, judgment]
 ---
 
 # I am a product thinker more than a pure engineer
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[idn-product-thinker-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note records a major identity shift so that role choices, project selection, and how I frame my own value all reflect it.

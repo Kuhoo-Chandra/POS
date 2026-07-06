@@ -2,18 +2,20 @@
 id: idn-operating-philosophy
 type: Identity
 domain: identity
-status: active
+status: deprecated
 confidence: high
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Current Identity.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[idn-leverage-over-career]]", "[[idn-systems-thinker]]", "[[idn-simplifier-of-complexity]]", "[[frw-decisions-from-incentives]]", "[[idn-recurring-thought-patterns]]"]
+related: ["[[idn-leverage-over-career]]", "[[idn-systems-thinker]]", "[[idn-simplifier-of-complexity]]", "[[frw-decisions-from-incentives]]", "[[idn-recurring-thought-patterns]]", "[[idn-operating-philosophy-r2]]"]
 depends_on: []
 tags: [philosophy, worldview, synthesis]
 ---
 
 # My operating philosophy
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[idn-operating-philosophy-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note is the one-statement synthesis of my current worldview — the root node the other identity notes elaborate. When a decision needs a fast check against "who am I trying to be," this is the note to load.

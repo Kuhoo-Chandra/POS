@@ -2,18 +2,20 @@
 id: idn-systems-thinker
 type: Identity
 domain: identity
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 2
+updated: 2026-07-07
+version: 3
 source: "sources/Current Identity.txt and sources/Professional Profile.txt — AI-synthesized profiles from conversation history, endorsed 2026-07"
-related: ["[[idn-operating-philosophy]]", "[[frw-decisions-from-incentives]]", "[[les-corp-dev-shifted-decision-lens]]"]
+related: ["[[idn-operating-philosophy]]", "[[frw-decisions-from-incentives]]", "[[les-corp-dev-shifted-decision-lens]]", "[[idn-systems-thinker-r2]]"]
 depends_on: []
 tags: [systems-thinking, cognitive-style]
 ---
 
 # I identify as a systems thinker, not a specialist
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[idn-systems-thinker-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note records how I actually approach problems, so that role choices and self-presentation stay aligned with the real cognitive style rather than the job title.

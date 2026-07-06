@@ -2,18 +2,20 @@
 id: idn-leverage-over-career
 type: Identity
 domain: identity
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 3
+updated: 2026-07-07
+version: 4
 source: "sources/Current Identity.txt, sources/Cognitive Operating System.txt, and sources/Financial Operating System.txt — AI-synthesized profiles from conversation history, endorsed 2026-07"
-related: ["[[idn-operating-philosophy]]", "[[idn-evolution-2024-2026]]", "[[frw-multi-capital-wealth-model]]"]
+related: ["[[idn-operating-philosophy]]", "[[idn-evolution-2024-2026]]", "[[frw-multi-capital-wealth-model]]", "[[idn-leverage-over-career-r2]]"]
 depends_on: []
 tags: [leverage, optionality, career-lens]
 ---
 
 # I build leverage, not a career
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[idn-leverage-over-career-r2]], a fresh re-extraction from source that also extracts the embedded five-question checklist as its own [[frw-leverage-evaluation-checklist]] Framework note. Retained for history, not for current retrieval.
 
 ## Purpose
 This note captures the primary lens through which I filter career decisions, so that future choices can be checked against it and departures from it become visible.

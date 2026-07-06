@@ -2,18 +2,20 @@
 id: idn-simplifier-of-complexity
 type: Identity
 domain: identity
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 2
+updated: 2026-07-07
+version: 3
 source: "sources/Current Identity.txt and sources/Cognitive Operating System.txt — AI-synthesized profiles from conversation history, endorsed 2026-07"
-related: ["[[idn-operating-philosophy]]", "[[idn-communication-is-leverage]]", "[[prf-elegant-invisible-work]]"]
+related: ["[[idn-operating-philosophy]]", "[[idn-communication-is-leverage]]", "[[prf-elegant-invisible-work]]", "[[idn-simplifier-of-complexity-r2]]"]
 depends_on: []
 tags: [clarity, communication, anti-jargon]
 ---
 
 # I simplify complexity for others
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[idn-simplifier-of-complexity-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note captures what became one of my strongest identities over the last year, so that writing, presenting, and design decisions can be held to it.

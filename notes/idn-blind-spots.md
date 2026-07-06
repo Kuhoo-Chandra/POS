@@ -2,18 +2,20 @@
 id: idn-blind-spots
 type: Identity
 domain: identity
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 4
+updated: 2026-07-07
+version: 5
 source: "sources/Current Identity.txt, sources/Cognitive Operating System.txt, sources/Personal Ventures & Thought-Process.txt, and sources/Financial Operating System.txt — AI-synthesized profiles from conversation history, endorsed 2026-07"
-related: ["[[idn-stable-strengths]]", "[[frw-decisions-from-incentives]]", "[[idn-operating-above-level]]", "[[idn-differentiated-risk-tolerance]]"]
+related: ["[[idn-stable-strengths]]", "[[frw-decisions-from-incentives]]", "[[idn-operating-above-level]]", "[[idn-differentiated-risk-tolerance]]", "[[idn-blind-spots-r2]]"]
 depends_on: []
 tags: [blind-spots, self-model, growth]
 ---
 
 # My known blind spots
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[idn-blind-spots-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note records the recurring gaps in my own patterns so that decisions, plans, and self-assessments can be checked against them — a blind spot that is written down and linked is at least partially defused.

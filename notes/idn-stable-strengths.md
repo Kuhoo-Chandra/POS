@@ -2,18 +2,20 @@
 id: idn-stable-strengths
 type: Identity
 domain: identity
-status: active
+status: deprecated
 confidence: high
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Current Identity.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[idn-blind-spots]]", "[[prf-quality-is-reasoning]]"]
+related: ["[[idn-blind-spots]]", "[[prf-quality-is-reasoning]]", "[[idn-stable-strengths-r2]]"]
 depends_on: []
 tags: [strengths, traits, cognitive-style]
 ---
 
 # My stable strengths
+
+**DEPRECATED (Pass 2, 2026-07-07):** superseded by [[idn-stable-strengths-r2]], produced by the corrected Pass 2 Writer extraction. Retained for history, not for current retrieval.
 
 ## Purpose
 This note records the traits that have stayed consistent while goals and identities shifted around them, because stable traits are the safest foundation to build strategies on.

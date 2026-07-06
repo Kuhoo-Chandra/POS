@@ -2,18 +2,20 @@
 id: idn-communication-is-leverage
 type: Identity
 domain: identity
-status: active
+status: deprecated
 confidence: medium
 created: 2026-07-06
-updated: 2026-07-06
-version: 1
+updated: 2026-07-07
+version: 2
 source: "sources/Current Identity.txt — AI-synthesized profile from conversation history, endorsed 2026-07"
-related: ["[[idn-simplifier-of-complexity]]", "[[les-inflection-points-ion-era]]"]
+related: ["[[idn-simplifier-of-complexity]]", "[[les-inflection-points-ion-era]]", "[[frw-communication-is-leverage]]"]
 depends_on: []
 tags: [communication, leverage, engineering]
 ---
 
 # Communication is part of engineering, and it is leverage
+
+**DEPRECATED (Pass 2, 2026-07-07):** this note mis-typed a portable, generalizable principle as a first-person Identity claim. Superseded by [[frw-communication-is-leverage]], the corrected Framework-type, third-person version. Retained for history, not for current retrieval.
 
 ## Purpose
 This note records the belief that dissolved the boundary between doing technical work and explaining it, so that communication effort is budgeted as real work rather than overhead.
